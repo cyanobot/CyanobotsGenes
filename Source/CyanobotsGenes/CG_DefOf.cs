@@ -146,6 +146,8 @@ namespace CyanobotsGenes
         public static GeneDef CYB_NeverBored;
         public static GeneDef CYB_LightFur;
         public static GeneDef CYB_Tabby;
+        public static GeneDef CYB_TigerTabby;
+        public static GeneDef CYB_ColorTabby;
         public static GeneDef CYB_PackBond;
         public static GeneDef CYB_Precocious;
         public static GeneDef CYB_PreyDrive;

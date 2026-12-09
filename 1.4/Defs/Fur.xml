@@ -5,13 +5,13 @@
     <defName>CYB_Tabby</defName>
     <noGraphic>true</noGraphic>
     <bodyTypeGraphicPaths>
-      <Male>Bodies/CYB_Tabby_Male</Male>
-      <Female>Bodies/CYB_Tabby_Female</Female>
-      <Hulk>Bodies/CYB_Tabby_Hulk</Hulk>
-      <Fat>Bodies/CYB_Tabby_Fat</Fat>
-      <Thin>Bodies/CYB_Tabby_Thin</Thin>
-      <Child>Bodies/CYB_Tabby_Child</Child>
-      <Baby>Bodies/CYB_Tabby_Child</Baby><!-- Always covered by swaddled graphic -->
+      <Male>Bodies/CYB_TigerTabby_Male</Male>
+      <Female>Bodies/CYB_TigerTabby_Female</Female>
+      <Hulk>Bodies/CYB_TigerTabby_Hulk</Hulk>
+      <Fat>Bodies/CYB_TigerTabby_Fat</Fat>
+      <Thin>Bodies/CYB_TigerTabby_Thin</Thin>
+      <Child>Bodies/CYB_TigerTabby_Child</Child>
+      <Baby>Bodies/CYB_TigerTabby_Child</Baby><!-- Always covered by swaddled graphic -->
     </bodyTypeGraphicPaths>
   </FurDef>
 

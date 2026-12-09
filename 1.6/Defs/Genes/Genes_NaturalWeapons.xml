@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<!--Claws-->
+<GeneDef ParentName="GeneHandsBase">
+	<defName>CYB_Claws</defName>
+	<label>claws</label>
+	<description>Carriers of this gene develop claws on their hands, strong and sharp enough to use as weapons.</description>
+	<iconPath>Genes/CYB_Claws</iconPath>
+	<biostatMet>-1</biostatMet>
+	<displayCategory>Violence</displayCategory>
+    <displayOrderInCategory>620</displayOrderInCategory> 
+	<capMods>
+		<li>
+			<capacity>Manipulation</capacity>
+			<postFactor>0.97</postFactor>
+		</li>
+	</capMods>
+	<modExtensions>
+		<li Class="VEF.Genes.GeneExtension">
+			<hediffsToBodyParts>
+				<li>
+					<hediff>CYB_Claws</hediff>
+					<bodyparts>
+						<li>Hand</li>
+						<li>Hand</li>
+					</bodyparts>
+				</li>
+			</hediffsToBodyParts>
+		</li>
+	</modExtensions>
+	<descriptionHyperlinks>
+		<HediffDef>CYB_Claws</HediffDef>
+	</descriptionHyperlinks>
+	<symbolPack>
+		<prefixSymbols>
+			<li><symbol>rip</symbol></li>
+			<li><symbol>shred</symbol></li>
+			<li><symbol>sav</symbol></li>
+			<li><symbol>sharp</symbol></li>
+		</prefixSymbols>
+		<suffixSymbols>
+			<li><symbol>claw</symbol></li>
+			<li><symbol>talon</symbol></li>
+		</suffixSymbols>
+	</symbolPack>
+</GeneDef>
+<HediffDef>
+	<defName>CYB_Claws</defName>
+	<label>claws</label>
+	<description>Claws strong and sharp enough to use as weapons. They get in the way of fine manipulation.</description>
+	<hediffClass>HediffWithComps</hediffClass>
+	<scenarioCanAdd>false</scenarioCanAdd>
+	<maxSeverity>1.0</maxSeverity>
+	<isBad>false</isBad>
+	<comps>
+		<li Class="HediffCompProperties_VerbGiver">
+			<tools>
+				<li>
+					<label>claws</label>
+					<capacities>
+						<li>Cut</li>
+					</capacities>
+					<power>18</power>
+					<cooldownTime>2</cooldownTime>
+				</li>
+			</tools>
+		</li>
+	</comps>
+</HediffDef>
+
+<!--Bite-->
+<GeneDef>
+	<defName>CYB_Fangs</defName>
+	<label>fangs</label>
+	<description>Carriers of this gene grow a mouthful of sharp carnivore teeth, large and sturdy enough to use as weapons.</description>
+	<iconPath>Genes/CYB_Fangs</iconPath>
+	<biostatMet>-1</biostatMet>
+	<displayCategory>Violence</displayCategory>
+    <displayOrderInCategory>621</displayOrderInCategory> 
+	<capMods>
+		<li>
+			<capacity>Talking</capacity>
+			<postFactor>0.95</postFactor>
+		</li>
+	</capMods>
+	<modExtensions>
+		<li Class="VEF.Genes.GeneExtension">
+			<hediffsToBodyParts>
+				<li>
+					<hediff>CYB_Fangs</hediff>
+					<bodyparts>
+						<li>Jaw</li>
+					</bodyparts>
+				</li>
+			</hediffsToBodyParts>
+		</li>
+	</modExtensions>
+	<symbolPack>
+		<prefixSymbols>
+			<li><symbol>rip</symbol></li>
+			<li><symbol>shred</symbol></li>
+			<li><symbol>sav</symbol></li>
+			<li><symbol>sharp</symbol></li>
+		</prefixSymbols>
+		<suffixSymbols>
+			<li><symbol>chomper</symbol></li>
+			<li><symbol>tooth</symbol></li>
+			<li><symbol>teeth</symbol></li>
+			<li><symbol>bite</symbol></li>
+			<li><symbol>fang</symbol></li>
+			<li><symbol>gnash</symbol></li>
+		</suffixSymbols>
+	</symbolPack>
+	<descriptionHyperlinks>
+		<HediffDef>CYB_Fangs</HediffDef>
+	</descriptionHyperlinks>
+</GeneDef>
+<HediffDef>
+	<defName>CYB_Fangs</defName>
+	<label>fangs</label>
+	<description>A mouthful of sharp carnivore teeth, large and sturdy enough to use as weapons.</description>
+	<hediffClass>HediffWithComps</hediffClass>
+	<scenarioCanAdd>false</scenarioCanAdd>
+	<maxSeverity>1.0</maxSeverity>
+	<isBad>false</isBad>
+	<comps>
+		<li Class="HediffCompProperties_VerbGiver">
+			<tools>
+				<li>
+					<label>teeth</label>
+					<capacities>
+					  <li>Bite</li>
+					</capacities>
+					<linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
+					<armorPenetration>0.1</armorPenetration>
+					<power>18</power>
+					<cooldownTime>2</cooldownTime>
+				</li>
+			</tools>
+		</li>
+	</comps>
+</HediffDef>
+
+</Defs>

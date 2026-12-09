@@ -11,6 +11,8 @@
 	</modExtensions>
   </GeneDef>
   
+  <!--pastel-->
+  
   <GeneDef ParentName="CYB_GeneColorHairBase">
 	<defName>CYB_HairBundle_Pastel</defName>
 	<label>pastel hair</label>
@@ -74,6 +76,8 @@
     <hairColorOverride>(205, 183, 126)</hairColorOverride>
   </GeneDef>
   
+  <!--purple-->
+  
   <GeneDef ParentName="CYB_GeneColorHairBase">
 	<defName>CYB_HairBundle_Purple</defName>
 	<label>varipurple hair</label>
@@ -130,6 +134,8 @@
     <hairColorOverride>(155, 134, 222)</hairColorOverride>
   </GeneDef>
   
+  <!--cool brown-->
+  
   <GeneDef ParentName="CYB_GeneColorHairBase">
 	<defName>CYB_HairBundle_CoolBrown</defName>
 	<label>cool brown hair</label>
@@ -171,5 +177,13 @@
     <label>licorice hair</label>
     <hairColorOverride>(37, 29, 24)</hairColorOverride>
   </GeneDef>
+  
+  <!--cat-->
+  
+  <GeneDef ParentName="CYB_GeneColorHairBase">
+    <defName>CYB_Hair_SmokeBlue</defName>
+    <label>smoke blue hair</label>
+    <hairColorOverride>(79, 88, 111)</hairColorOverride>
+  </GeneDef>    
   
 </Defs>

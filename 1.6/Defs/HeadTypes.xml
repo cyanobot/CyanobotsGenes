@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <HeadTypeDef ParentName="AverageBase" Name="CYB_FaceTuft_Base" Abstract="True">
+    <requiredGenes>
+      <li>CYB_FaceTuft</li>
+    </requiredGenes>  
+  </HeadTypeDef>
+
+  <HeadTypeDef ParentName="CYB_FaceTuft_Base">
+    <defName>CYB_Female_FaceTuft_Normal</defName>
+    <graphicPath>Heads/CYB_Female_FaceTuft_Normal</graphicPath>
+    <gender>Female</gender>
+    <eyeOffsetEastWest>(0.13, 0, 0.17)</eyeOffsetEastWest>
+  </HeadTypeDef>
+
+  <HeadTypeDef ParentName="CYB_FaceTuft_Base">
+    <defName>CYB_Female_FaceTuft_Pointy</defName>
+    <graphicPath>Heads/CYB_Female_FaceTuft_Pointy</graphicPath>
+    <gender>Female</gender>
+    <eyeOffsetEastWest>(0.13, 0, 0.17)</eyeOffsetEastWest>
+  </HeadTypeDef>
+
+  <HeadTypeDef ParentName="CYB_FaceTuft_Base">
+    <defName>CYB_Female_FaceTuft_Wide</defName>
+    <graphicPath>Heads/CYB_Female_FaceTuft_Wide</graphicPath>
+    <gender>Female</gender>
+    <eyeOffsetEastWest>(0.13, 0, 0.17)</eyeOffsetEastWest>
+  </HeadTypeDef>
+
+  <HeadTypeDef ParentName="CYB_FaceTuft_Base">
+    <defName>CYB_Male_FaceTuft_Normal</defName>
+    <graphicPath>Heads/CYB_Male_FaceTuft_Normal</graphicPath>
+    <gender>Male</gender>
+    <eyeOffsetEastWest>(0.18, 0, 0.17)</eyeOffsetEastWest>
+  </HeadTypeDef>
+  
+  <HeadTypeDef ParentName="CYB_FaceTuft_Base">
+    <defName>CYB_Male_FaceTuft_Wide</defName>
+    <graphicPath>Heads/CYB_Male_FaceTuft_Wide</graphicPath>
+    <gender>Male</gender>
+    <eyeOffsetEastWest>(0.18, 0, 0.17)</eyeOffsetEastWest>
+  </HeadTypeDef>
+  
+  <HeadTypeDef ParentName="CYB_FaceTuft_Base">
+    <defName>CYB_Male_FaceTuft_Pointy</defName>
+    <graphicPath>Heads/CYB_Male_FaceTuft_Pointy</graphicPath>
+    <gender>Male</gender>
+    <eyeOffsetEastWest>(0.18, 0, 0.17)</eyeOffsetEastWest>
+  </HeadTypeDef>
+  
+</Defs>

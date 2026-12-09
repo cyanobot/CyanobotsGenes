@@ -20,7 +20,7 @@
     <renderNodeProperties>
       <li Class="CyanobotsGenes.PawnRenderNodeProperties_OffsetByBodyType">
 		<workerClass>CyanobotsGenes.PawnRenderNodeWorker_TailFlipWhenCrawling</workerClass>
-        <texPath>BodyAttachments/CYB_CatTail</texPath>
+        <texPath>BodyAttachments/CYB_TigerTail</texPath>
         <colorType>Hair</colorType>
         <overrideMeshSize>(1, 1)</overrideMeshSize>
         <parentTagDef>Body</parentTagDef>

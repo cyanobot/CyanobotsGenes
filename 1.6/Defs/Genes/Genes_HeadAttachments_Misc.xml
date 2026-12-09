@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<!--Flat nose-->
+<GeneDef>
+	<defName ParentName="GeneNoseBase">CYB_Nose_Flat</defName>
+	<label>nostril slits</label>
+	<description>Carriers of this gene develop no external nose, only two nostril slits. This is widely considered to give them a somewhat skull-like appearance.</description>
+	<iconPath>Genes/CYB_Nose_Flat</iconPath>
+	<displayCategory>Cosmetic</displayCategory>
+    <displayOrderInCategory>82</displayOrderInCategory> 
+	<biostatCpx>0</biostatCpx>
+    <renderNodeProperties>
+      <li Class="CyanobotsGenes.PawnRenderNodeProperties_ByHeadTypeCategory">
+        <texPath>HeadAttachments/CYB_Nose_Flat</texPath>
+        <useSkinShader>true</useSkinShader>
+        <parentTagDef>Head</parentTagDef>
+        <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        <visibleFacing>
+          <li>East</li>
+          <li>South</li>
+          <li>West</li>
+        </visibleFacing>
+        <drawData>
+          <defaultData>
+            <layer>66</layer>
+          </defaultData>
+        </drawData>
+		<headTypeCategoryDataEast>
+			<li>
+				<category>Male</category>
+				<offset>(-0.00,0,-0.01)</offset>
+			</li>
+			<li>
+				<category>Female</category>
+				<offset>(-0.035,0,-0.005)</offset>
+			</li>
+			<li>
+				<category>FemaleNarrow</category>
+				<offset>(-0.08, 0, -0.025)</offset>
+			</li>
+			<li>
+				<category>MaleNarrow</category>
+				<offset>(-0.08, 0, -0.025)</offset>
+			</li>
+			<li>
+				<category>HeavyJaw</category>
+				<offset>(-0.005,0,-0.01)</offset>
+			</li>
+		</headTypeCategoryDataEast>
+		<headTypeCategoryDataSouth>
+			<li>
+				<category>MaleNarrow</category>
+				<scale>(0.85,1,1)</scale>
+			</li>
+			<li>
+				<category>FemaleNarrow</category>
+				<scale>(0.85,1,1)</scale>
+			</li>
+		</headTypeCategoryDataSouth>
+      </li>
+    </renderNodeProperties>
+    <missingGeneRomanceChanceFactor>0.4</missingGeneRomanceChanceFactor>
+	<symbolPack>
+		<prefixSymbols>
+			<li><symbol>skull</symbol></li>
+			<li><symbol>ug</symbol></li>
+		</prefixSymbols>
+	</symbolPack>
+</GeneDef>
+
+<!--Head frill-->
+<GeneDef ParentName="GeneHeadboneBase">
+	<defName>CYB_HeadFrill</defName>
+	<label>head frill</label>
+	<description>Carriers grow a large, prominent pair of frills from their foreheads.</description>
+	<iconPath>Genes/CYB_HeadFrill</iconPath>
+    <displayOrderInCategory>115</displayOrderInCategory>
+    <renderNodeProperties>
+      <li>
+        <nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+        <workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+        <texPath>HeadAttachments/CYB_HeadFrill</texPath>
+        <useSkinShader>true</useSkinShader>
+        <useRottenColor>true</useRottenColor>
+        <colorType>Skin</colorType>
+        <parentTagDef>Head</parentTagDef>
+        <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        <drawData>
+          <defaultData>
+            <layer>65</layer>
+          </defaultData>
+          <dataNorth>
+            <layer>10</layer>
+          </dataNorth>
+        </drawData>
+      </li>
+	  <li>
+			<workerClass>CyanobotsGenes.PawnRenderNodeWorker_Skeletal</workerClass>
+			<texPath>HeadAttachments/CYB_HeadFrill_Dessicated</texPath>
+			<parentTagDef>Head</parentTagDef>
+			<useSkinShader>true</useSkinShader>
+			<useRottenColor>true</useRottenColor>
+			<rotDrawMode>Dessicated</rotDrawMode>
+			<drawData>
+				<defaultData>
+					<layer>65</layer>
+				</defaultData>
+				<dataNorth>
+					<layer>10</layer>
+				</dataNorth>
+			</drawData>
+		</li>
+    </renderNodeProperties>
+	<symbolPack>
+		<prefixSymbols>
+			<li><symbol>frill</symbol></li>
+			<li><symbol>crest</symbol></li>
+			<li><symbol>fan</symbol></li>
+		</prefixSymbols>
+		<suffixSymbols>
+			<li><symbol>fish</symbol></li>
+			<li><symbol>lizard</symbol></li>
+		</suffixSymbols>
+	</symbolPack>
+</GeneDef>
+
+<GeneDef ParentName="GeneHairStyleBase">
+	<defName>CYB_Hair_Fringeless</defName>
+	<label>fringeless</label>
+	<description>Carriers will only grow hairstyles that leave the forehead bare, suitable for pairing with genes such as head frills.</description>
+	<displayCategory>Cosmetic</displayCategory>
+	<iconPath>Genes/CYB_Hair_Fringeless</iconPath>
+    <displayOrderInCategory>59</displayOrderInCategory>
+	<biostatCpx>0</biostatCpx>
+	<hairTagFilter>
+		<whitelist>true</whitelist>
+		<tags>
+			<li>CYB_Fringeless</li>
+		</tags>
+	</hairTagFilter>
+</GeneDef>
+
+        
+<!--Tusks-->
+<GeneDef>
+	<defName>CYB_Tusks</defName>
+	<label>tusks</label>
+	<description>Carriers' lower canines grow very large, protruding visibly from the mouth.</description>
+	<iconPath>Genes/CYB_Tusks</iconPath>
+	<biostatCpx>0</biostatCpx>
+	<displayCategory>Cosmetic</displayCategory>
+    <displayOrderInCategory>89</displayOrderInCategory>
+	<exclusionTags>
+		<li>Teeth</li>
+	</exclusionTags>
+    <renderNodeProperties>
+      <li Class="CyanobotsGenes.PawnRenderNodeProperties_ByHeadTypeCategory">
+        <texPath>HeadAttachments/CYB_Tusks</texPath>
+        <parentTagDef>Head</parentTagDef>
+        <rotDrawMode>Fresh, Rotting, Dessicated</rotDrawMode>
+        <drawData>
+          <defaultData>
+            <layer>67</layer>
+          </defaultData>
+          <dataNorth>
+            <layer>10</layer>
+          </dataNorth>
+        </drawData>
+		<headTypeCategoryDataEast>
+			<li>
+				<category>Female</category>
+				<offset>(-0.04,0,-0.02)</offset>
+			</li>
+			<li>
+				<category>FemaleNarrow</category>
+				<offset>(-0.08, 0, -0.04)</offset>
+			</li>
+			<li>
+				<category>MaleNarrow</category>
+				<offset>(-0.08, 0, -0.04)</offset>
+			</li>
+			<li>
+				<category>HeavyJaw</category>
+				<offset>(0.02, 0, -0.02)</offset>
+			</li>
+		</headTypeCategoryDataEast>
+		<headTypeCategoryDataSouth>
+			<li>
+				<category>MaleNarrow</category>
+				<scale>(0.85,1,1)</scale>
+			</li>
+			<li>
+				<category>FemaleNarrow</category>
+				<scale>(0.85,1,1)</scale>
+			</li>
+		</headTypeCategoryDataSouth>
+      </li>
+    </renderNodeProperties>
+	<symbolPack>
+		<prefixSymbols>
+			<li><symbol>tusk</symbol></li>
+		</prefixSymbols>
+		<suffixSymbols>
+			<li><symbol>boar</symbol></li>
+			<li><symbol>orc</symbol></li>
+			<li><symbol>toof</symbol></li>
+		</suffixSymbols>
+	</symbolPack>
+</GeneDef>
+
+<!-- facial tufts -->
+
+<GeneDef ParentName="GeneJawBase">
+	<defName>CYB_FaceTuft</defName>
+	<label>facial tufts</label>
+	<labelShortAdj>tufted</labelShortAdj>
+	<description>Carriers of this gene grow tufts of slightly longer fur from their jawlines.</description>
+    <displayCategory>Cosmetic</displayCategory>
+    <iconPath>Genes/CYB_FaceTuft</iconPath>
+    <iconColor>(1, 1, 1)</iconColor>
+    <prerequisite>CYB_LightFur</prerequisite>
+    <randomChosen>true</randomChosen>
+    <forcedHeadTypes>
+      <li>CYB_Female_FaceTuft_Normal</li>
+      <li>CYB_Female_FaceTuft_Pointy</li>
+      <li>CYB_Female_FaceTuft_Wide</li>
+      <li>CYB_Male_FaceTuft_Normal</li>
+      <li>CYB_Male_FaceTuft_Wide</li>
+      <li>CYB_Male_FaceTuft_Pointy</li>
+    </forcedHeadTypes>
+    <displayOrderInCategory>95</displayOrderInCategory>
+</GeneDef>
+
+</Defs>

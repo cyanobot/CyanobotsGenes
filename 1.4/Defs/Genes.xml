@@ -440,11 +440,11 @@
     </forcedHeadTypes>
 	<graphicData>
 		<graphicPaths>
-			<li>HeadAttachments/CYB_TabbyStripesA</li>
-			<li>HeadAttachments/CYB_TabbyStripesB</li>
-			<li>HeadAttachments/CYB_TabbyStripesC</li>
-			<li>HeadAttachments/CYB_TabbyStripesD</li>
-			<li>HeadAttachments/CYB_TabbyStripesE</li>
+			<li>HeadAttachments/CYB_TigerTabbyStripesA</li>
+			<li>HeadAttachments/CYB_TigerTabbyStripesB</li>
+			<li>HeadAttachments/CYB_TigerTabbyStripesC</li>
+			<li>HeadAttachments/CYB_TigerTabbyStripesD</li>
+			<li>HeadAttachments/CYB_TigerTabbyStripesE</li>
 		</graphicPaths>
 		<layer>PostSkin</layer>
 		<fur>CYB_Tabby</fur>
@@ -512,7 +512,7 @@
       <PawnTrapSpringChance>0.5</PawnTrapSpringChance>
       </statFactors>
     <graphicData>
-      <graphicPath>BodyAttachments/CYB_CatTail</graphicPath>
+      <graphicPath>BodyAttachments/CYB_TigerTail</graphicPath>
       <colorType>Hair</colorType>
       <drawOffsetNorth>(0, 0.2, -0.15)</drawOffsetNorth>
       <drawOffsetSouth>(0, -0.1, -0.15)</drawOffsetSouth>

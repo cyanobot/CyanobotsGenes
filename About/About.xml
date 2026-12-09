@@ -8,7 +8,7 @@
 		<li>1.5</li>
 		<li>1.6</li>
     </supportedVersions>
-    <description>Approximately 50 new genes, functional and cosmetic, to add to your gene pool. Requires Biotech.
+    <description>Approximately 100 new genes, functional and cosmetic, to add to your gene pool. Requires Biotech.
         
 Genes:
 - 3 templates that generate genes dynamically from loaded xenotypes
@@ -26,8 +26,8 @@ Genes:
 - genetic blindness/mutism
 - 7 trait-forcing genes including 2 new traits
 - claws, fangs, and tough skin
-- 14 more miscellaneous
-- head frills, tusks, and nostril slits
+- 15 more miscellaneous
+- head frills, tusks, new cat ears, and nostril slits
 - tabby-patterned fur
 - 2 tails
 - 2 blood colors, 3 eye colors, 1 alternative eye graphic
@@ -80,9 +80,9 @@ Genes:
 		<li>Ludeon.RimWorld.Biotech</li>
 		<li>OskarPotocki.VanillaFactionsExpanded.Core</li>
 		<li>telardo.BetterGeneGraphicsFramework</li>
-		<li>EBSG.Food</li>
-		<li>EBSG.AiO</li>
 		<li>sindre0830.universum</li>
 	</loadAfter>	
-
+	<loadBefore>
+		<li>EBSG.Archite</li>
+	</loadBefore>
 </ModMetaData>

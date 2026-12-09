@@ -65,11 +65,11 @@
 			<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
 			<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
 			<texPaths>
-				<li>HeadAttachments/CYB_TabbyStripesA</li>
-				<li>HeadAttachments/CYB_TabbyStripesB</li>
-				<li>HeadAttachments/CYB_TabbyStripesC</li>
-				<li>HeadAttachments/CYB_TabbyStripesD</li>
-				<li>HeadAttachments/CYB_TabbyStripesE</li>
+				<li>HeadAttachments/CYB_TigerTabbyStripesA</li>
+				<li>HeadAttachments/CYB_TigerTabbyStripesB</li>
+				<li>HeadAttachments/CYB_TigerTabbyStripesC</li>
+				<li>HeadAttachments/CYB_TigerTabbyStripesD</li>
+				<li>HeadAttachments/CYB_TigerTabbyStripesE</li>
 			</texPaths>
 			<parentTagDef>Head</parentTagDef>
 			<useSkinShader>true</useSkinShader>

@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
-  
-  <Operation Class="PatchOperationAdd">
+
+<!--Bloodfeeder clashes with Bodyfeeder but Bodyfeeder does not clash with other hemogenic traits-->
+<Operation Class="PatchOperationAdd">
 	<xpath>Defs/GeneDef[defName="Bloodfeeder"]</xpath>
 	<value>
 		<exclusionTags>
 			<li>Bodyfeeder</li>
 		</exclusionTags>
 	</value>
-  </Operation>
+</Operation>
 
 <!--make each of the sight genes conflict with blindness without conflicting with each other-->
 
@@ -33,6 +34,45 @@
 	<value>
 		<li>CYB_DarkVision</li>
 	</value>
+</Operation>
+
+<!--Neversleep conflicts with Cathemeral but other sleep genes do not-->
+
+<Operation Class="PatchOperationConditional">
+	<xpath>Defs/GeneDef[defName="Neversleep"]/exclusionTags</xpath>
+	<nomatch Class="PatchOperationAdd">
+		<xpath>Defs/GeneDef[defName="Neversleep"]</xpath>
+		<value>
+			<exclusionTags/>
+		</value>
+	</nomatch>
+</Operation>
+<Operation Class="PatchOperationAdd">
+	<xpath>Defs/GeneDef[defName="Neversleep"]/exclusionTags</xpath>
+	<value>
+		<li>CYB_Neversleep</li>
+	</value>
+</Operation>
+
+<!--Cathemeral conflicts with genes that force NightOwl-->
+<Operation Class="PatchOperationAdd">
+	<xpath>Defs/GeneDef[
+		(forcedTraits/li/def="NightOwl")
+		and (not(exclusionTags))
+		]</xpath>
+	<value>
+		<exclusionTags/>
+	</value>
+	<success>Always</success>
+</Operation>
+<Operation Class="PatchOperationAdd">
+	<xpath>Defs/GeneDef[
+		forcedTraits/li/def="NightOwl"
+		]/exclusionTags</xpath>
+	<value>
+		<li>NightOwl</li>
+	</value>
+	<success>Always</success>
 </Operation>
 
 </Patch>

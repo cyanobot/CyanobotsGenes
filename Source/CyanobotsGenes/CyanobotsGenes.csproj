@@ -88,10 +88,21 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Bodyfeeder\Harmony\FloatMenuOptionProvider_Ingest_Bodyfeeder_Patch.cs" />
+    <Compile Include="GeneGraphics\BodyTypeOffset.cs" />
+    <Compile Include="GeneGraphics\Tabby\Gene_ExposeData_Patch.cs" />
+    <Compile Include="GeneGraphics\Tabby\Gene_TabbyPlaceholder.cs" />
+    <Compile Include="GeneGraphics\Tabby\HeadTypeDef_GetGraphic_Patch.cs" />
+    <Compile Include="GeneGraphics\Tabby\HeadTypeDef_Tabby.cs" />
+    <Compile Include="GeneGraphics\Tabby\PawnRenderNode_TabbyHeadReplacement.cs" />
+    <Compile Include="GeneGraphics\Tabby\PawnRenderNode_TabbyTail.cs" />
+    <Compile Include="GeneGraphics\Tabby\PawnRenderNode_TabbyAttachmentHead.cs" />
+    <Compile Include="GeneGraphics\Tabby\TabbyType.cs" />
+    <Compile Include="GeneGraphics\Tabby\TabbyUtility.cs" />
     <Compile Include="GeneticDiet\Harmony\CompIngredients_AllowStackWith_Patch.cs" />
     <Compile Include="GeneticDiet\Harmony\FloatMenuOptionProvider_Ingest_Diet_Patch.cs" />
     <Compile Include="GeneticDiet\Harmony\TransferableUtility_TransferAsOne_Patch.cs" />
     <Compile Include="LightSensitivity\LightSensitivityUtility.cs" />
+    <Compile Include="GeneGraphics\Tabby\PawnRenderNode_TabbyFur.cs" />
     <Compile Include="TemplateGenes\Caste\CasteUtility.cs" />
     <Compile Include="TemplateGenes\Caste\GeneExtension_Caste.cs" />
     <Compile Include="Precocious\Harmony\GenerateTraits_Patch.cs" />
