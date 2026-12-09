@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<GeneDef ParentName="GeneEarsBase" Name="CYB_CatEarsBase" Abstract="True">
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>cat</symbol></li>
+        <li><symbol>kitty</symbol></li>
+        <li><symbol>kit</symbol></li>
+        <li><symbol>tom</symbol></li>
+      </prefixSymbols>
+      <suffixSymbols>
+        <li><symbol>cat</symbol></li>
+        <li><symbol>kitten</symbol></li>
+        <li><symbol>ear</symbol></li>
+      </suffixSymbols>
+    </symbolPack>
+    <displayOrderInCategory>72</displayOrderInCategory>
+</GeneDef>
+
+<!-- Cat ears basic -->
+<GeneDef ParentName="CYB_CatEarsBase">
+	<defName>CYB_CatEars</defName>
+	<label>basic cat ears</label>
+	<description>Carriers grow pointed cat-like ears.</description>
+	<iconPath>Genes/CYB_CatEars</iconPath>    
+	<renderNodeProperties>
+      <li>
+        <nodeClass>CyanobotsGenes.PawnRenderNode_TabbyAttachmentHead</nodeClass>
+        <workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+        <texPath>HeadAttachments/CYB_CatEars</texPath>
+        <colorType>Hair</colorType>
+        <parentTagDef>Head</parentTagDef>
+        <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        <drawData>
+          <defaultData>
+            <layer>70</layer>
+          </defaultData>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+</GeneDef>
+
+<!-- Cat ears fluffy -->
+<GeneDef ParentName="CYB_CatEarsBase">
+	<defName>CYB_CatEarsFluffy</defName>
+	<label>fluffy cat ears</label>
+	<description>Carriers grow pointed cat-like ears with tufts of white fluff inside.</description>
+	<iconPath>Genes/CYB_CatEarsFluffy</iconPath>
+	<renderNodeProperties>
+      <li>
+        <nodeClass>CyanobotsGenes.PawnRenderNode_TabbyAttachmentHead</nodeClass>
+        <workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+        <texPath>HeadAttachments/CYB_CatEarsFluffy</texPath>
+        <colorType>Hair</colorType>
+        <parentTagDef>Head</parentTagDef>
+        <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        <drawData>
+          <defaultData>
+            <layer>70</layer>
+          </defaultData>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+</GeneDef>
+
+<!-- Cat ears large -->
+<GeneDef ParentName="CYB_CatEarsBase">
+	<defName>CYB_CatEarsLarge</defName>
+	<label>large cat ears</label>
+	<description>Carriers grow very large, pointed cat-like ears.</description>
+	<iconPath>Genes/CYB_CatEarsLarge</iconPath>
+	<renderNodeProperties>
+      <li>
+        <nodeClass>CyanobotsGenes.PawnRenderNode_TabbyAttachmentHead</nodeClass>
+        <workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+        <texPath>HeadAttachments/CYB_CatEarsLarge</texPath>
+        <colorType>Hair</colorType>
+        <parentTagDef>Head</parentTagDef>
+        <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        <drawData>
+          <defaultData>
+            <layer>70</layer>
+          </defaultData>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+</GeneDef>
+
+<!-- Cat ears round -->
+<GeneDef ParentName="CYB_CatEarsBase">
+	<defName>CYB_CatEarsRound</defName>
+	<label>round cat ears</label>
+	<description>Carriers grow small, fluffy cat-like ears.</description>
+	<iconPath>Genes/CYB_CatEarsRound</iconPath>
+	<renderNodeProperties>
+      <li>
+        <nodeClass>CyanobotsGenes.PawnRenderNode_TabbyAttachmentHead</nodeClass>
+        <workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+        <texPath>HeadAttachments/CYB_CatEarsRound</texPath>
+        <colorType>Hair</colorType>
+        <parentTagDef>Head</parentTagDef>
+        <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        <drawData>
+          <defaultData>
+            <layer>70</layer>
+          </defaultData>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+</GeneDef>
+
+</Defs>

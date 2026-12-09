@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<!--LightFur-->
+<GeneDef>
+	<defName>CYB_LightFur</defName>
+	<label>light fur</label>
+	<labelShortAdj>lightfurred</labelShortAdj>
+    <iconPath>Genes/CYB_LightFur</iconPath>
+	<description>Carriers of this gene grow a thin coat of fine, soft fur that provides little protection from the elements and gets soaked easily.</description>
+	<biostatCpx>1</biostatCpx>
+	<displayCategory>CYB_Fur</displayCategory>
+    <displayOrderInCategory>10</displayOrderInCategory>
+	<exclusionTags>
+      <li>Fur</li>
+    </exclusionTags>
+    <skinIsHairColor>true</skinIsHairColor>
+    <tattoosVisible>false</tattoosVisible>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>plush</symbol></li>
+        <li><symbol>soft</symbol></li>
+        <li><symbol>velvet</symbol></li>
+      </prefixSymbols>
+      <suffixSymbols>
+        <li><symbol>plush</symbol></li>
+        <li><symbol>fur</symbol></li>
+        <li><symbol>coat</symbol></li>
+        <li><symbol>fuzz</symbol></li>
+      </suffixSymbols>
+    </symbolPack>	
+  </GeneDef>
+  
+<!--Tabby-->
+<GeneDef Name="CYB_Tabby_Base" Abstract="True">
+	<displayCategory>CYB_Fur</displayCategory>
+    <displayOrderInCategory>20</displayOrderInCategory>
+	<prerequisite>CYB_LightFur</prerequisite>
+	<fur>CYB_ColorTabby</fur>
+    <randomChosen>true</randomChosen>
+    <exclusionTags>
+      <li>CYB_Tabby</li>
+    </exclusionTags>
+	<renderNodeProperties>
+		<li>
+			<nodeClass>CyanobotsGenes.PawnRenderNode_TabbyFur</nodeClass>
+			<workerClass>PawnRenderNodeWorker_Fur</workerClass>
+			<baseLayer>5</baseLayer>
+			<rotDrawMode>Fresh, Rotting</rotDrawMode>
+			<colorType>Hair</colorType>
+			<parentTagDef>Body</parentTagDef>
+		</li>
+		<li>
+			<nodeClass>CyanobotsGenes.PawnRenderNode_TabbyHeadReplacement</nodeClass>
+			<workerClass>PawnRenderNodeWorker_Head</workerClass>
+			<texPaths>
+				<li>HeadAttachments/CYB_TabbyStripesHead_A</li>
+				<li>HeadAttachments/CYB_TabbyStripesHead_B</li>
+				<li>HeadAttachments/CYB_TabbyStripesHead_C</li>
+				<li>HeadAttachments/CYB_TabbyStripesHead_D</li>
+				<li>HeadAttachments/CYB_TabbyStripesHead_E</li>
+			</texPaths>
+			<colorType>Hair</colorType>
+			<rotDrawMode>Fresh, Rotting</rotDrawMode>
+			<drawData>
+			  <defaultData>
+				<layer>51</layer>
+			  </defaultData>
+			</drawData>
+		</li>
+	</renderNodeProperties>
+	<symbolPack>
+      <prefixSymbols>
+        <li><symbol>tabby</symbol></li>
+        <li><symbol>stripe</symbol></li>
+      </prefixSymbols>
+      <suffixSymbols>
+        <li><symbol>cat</symbol></li>
+        <li><symbol>kitten</symbol></li>
+        <li><symbol>tiger</symbol></li>
+      </suffixSymbols>
+    </symbolPack>	
+</GeneDef>
+
+<!--placeholder for compatibility with old saves
+	using old gene defName-->
+<GeneDef>
+	<defName>CYB_Tabby</defName>
+	<label>CYB_Tabby (DEBUG)</label>
+	<description>This gene is not supposed to be visible. It exists to update pawns from old saves to the new tabby genes.</description>
+	<geneClass>CyanobotsGenes.Gene_TabbyPlaceholder</geneClass>
+	<canGenerateInGeneSet>False</canGenerateInGeneSet>
+	<modExtensions>
+	<li Class="VEF.Genes.GeneExtension">
+		<hideGene>True</hideGene>
+		<disableGeneExtraction>True</disableGeneExtraction>
+	</li>
+	</modExtensions>
+</GeneDef>
+
+<GeneDef ParentName="CYB_Tabby_Base">
+	<defName>CYB_TigerTabby</defName>
+	<label>tiger tabby</label>
+	<labelShortAdj>tiger</labelShortAdj>
+	<iconPath>Genes/CYB_TigerTabby</iconPath>
+	<description>Carriers of this gene express patterning genes taken from various feline species. Their light fur is striped with black.</description>
+	<fur>CYB_TigerTabby</fur>
+	<renderNodeProperties Inherit="False">
+		<li>
+			<nodeClass>PawnRenderNode_Fur</nodeClass>
+			<workerClass>PawnRenderNodeWorker_Fur</workerClass>
+			<baseLayer>5</baseLayer>
+			<rotDrawMode>Fresh, Rotting</rotDrawMode>
+			<colorType>Hair</colorType>
+			<parentTagDef>Body</parentTagDef>
+		</li>
+		<li>
+			<nodeClass>CyanobotsGenes.PawnRenderNode_TabbyHeadReplacement</nodeClass>
+			<workerClass>PawnRenderNodeWorker_Head</workerClass>
+			<texPaths>
+				<li>HeadAttachments/CYB_TabbyStripesHead_A</li>
+				<li>HeadAttachments/CYB_TabbyStripesHead_B</li>
+				<li>HeadAttachments/CYB_TabbyStripesHead_C</li>
+				<li>HeadAttachments/CYB_TabbyStripesHead_D</li>
+				<li>HeadAttachments/CYB_TabbyStripesHead_E</li>
+			</texPaths>
+			<colorType>Hair</colorType>
+			<rotDrawMode>Fresh, Rotting</rotDrawMode>
+			<drawData>
+			  <defaultData>
+				<layer>51</layer>
+			  </defaultData>
+			</drawData>
+		</li>
+	</renderNodeProperties>    
+</GeneDef>
+
+<GeneDef ParentName="CYB_Tabby_Base">
+	<defName>CYB_ColorTabby</defName>
+	<label>tabby</label>
+	<iconPath>Genes/CYB_ColorTabby</iconPath>
+	<description>Carriers of this gene express patterning genes taken from various feline species. Their light fur is tabby striped.</description>
+</GeneDef>
+
+<GeneDef ParentName="CYB_Tabby_Base">
+	<defName>CYB_SolidColor</defName>
+	<label>solid color</label>
+	<labelShortAdj>self</labelShortAdj>
+	<iconPath>Genes/CYB_SolidColor</iconPath>
+	<description>Carriers of this gene do not have patterned fur. (Use with tabby genes to randomise pattern/no pattern).</description>
+	<fur IsNull="True"/>
+	<renderNodeProperties Inherit="False"/>
+	<symbolPack Inherit="False"/>
+</GeneDef>
+
+</Defs>
